@@ -150,8 +150,10 @@ python stuck_candidates.py candidates.csv --stale-days 5 -o "C:/Users/me/Desktop
 
 | File | Purpose |
 |------|---------|
+| `stuck_candidates_tool.zip` | The zip file containing `stuck_candidates.py`, `stuck_candidates.py`, `sample_candidates_messy.csv`|
 | `stuck_candidates.py` | The tool |
-| `sample_candidates.csv` | Clean example input |
+| `stuck_candidates.py` | Clean example input |
 | `sample_candidates_messy.csv` | Example with deliberate problems, to see the data check |
 | `README.md` | This file |
+| `Hiring Manager Files` | An example output using another example input |
 
