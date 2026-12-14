@@ -155,5 +155,5 @@ python stuck_candidates.py candidates.csv --stale-days 5 -o "C:/Users/me/Desktop
 | `stuck_candidates.py` | Clean example input |
 | `sample_candidates_messy.csv` | Example with deliberate problems, to see the data check |
 | `README.md` | This file |
-| `Hiring Manager Files` | An example output using another example input |
+| `Stuck Candidates - 2026-12-13` | An example output using another example input |
 
