@@ -1,0 +1,7 @@
+﻿#,Candidate,Email,Job Title,Priority,Days Stuck,Why Stuck,Suggested Next Action,Current Status,Status Date,Assessment Score,Also Applied For
+1,Hana Nguyen,hana.nguyen@example.com,Electrician,High,28,In 'New Candidate' for 28 days (limit is 7),Move to the next step or close the candidate out.,New candidate,2026-11-15,85,
+2,Ben Kim,ben.kim@example.com,Electrician,High,25,In 'New Candidate' for 25 days (limit is 7),Move to the next step or close the candidate out.,New candidate,2026-11-18,64,
+3,Lena Lee,lena.lee@example.com,Electrician,High,23,In 'Interview Scheduled' for 23 days (limit is 7),Move to the next step or close the candidate out.,Interview Scheduled,2026-11-20,91,Plumber (Interview Requested)
+4,Ana Smith,ana.smith@example.com,Electrician,High,17,In 'Send Assessment' for 17 days (limit is 7),Move to the next step or close the candidate out.,Send Assessment,2026-11-26,72,
+5,Pia Lee,pia.lee@example.com,Electrician,Medium,13,"Finished assessment 13 days ago, no call yet | In 'Assessment Completed' for 13 days (limit is 7)","Review the score, then call the candidate or reject them. | Move to the next step or close the candidate out.",Assessment Completed,2026-11-30,,
+6,Pia Lopez,pia.lopez@example.com,Electrician,Medium,13,In 'Interview Scheduled' for 13 days (limit is 7),Move to the next step or close the candidate out.,Interview Scheduled,2026-11-30,85,

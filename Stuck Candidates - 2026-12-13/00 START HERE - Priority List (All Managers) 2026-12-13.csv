@@ -1,0 +1,27 @@
+﻿Rank,Priority,Candidate,Job Title,Hiring Manager,Days Stuck,Why Stuck,Suggested Next Action
+1,High,Kai Lopez,Office Assistant,Dana Wu,33,In 'Interview Scheduled' for 33 days (limit is 7),Move to the next step or close the candidate out.
+2,High,Ana Kim,Customer Service Rep,Dana Wu,32,In 'Send Assessment' for 32 days (limit is 7),Move to the next step or close the candidate out.
+3,High,Kai Brown,Plumber,Mike Torres,32,In 'Interview Requested' for 32 days (limit is 7),Move to the next step or close the candidate out.
+4,High,Pia Patel,Customer Service Rep,Dana Wu,32,In 'Offer Sent' for 32 days (limit is 7),Move to the next step or close the candidate out.
+5,High,Nia Brown,Office Assistant,Dana Wu,31,In 'Send Assessment' for 31 days (limit is 7),Move to the next step or close the candidate out.
+6,High,Sam Santos,Office Assistant,Dana Wu,29,In 'Interview Scheduled' for 29 days (limit is 7),Move to the next step or close the candidate out.
+7,High,Dev Garcia,Customer Service Rep,Dana Wu,28,In 'Offer Sent' for 28 days (limit is 7),Move to the next step or close the candidate out.
+8,High,Hana Nguyen,Electrician,Unassigned,28,In 'New Candidate' for 28 days (limit is 7),Move to the next step or close the candidate out.
+9,High,Lena Lee,Plumber,Mike Torres,28,In 'Interview Requested' for 28 days (limit is 7),Move to the next step or close the candidate out.
+10,High,Ben Kim,Electrician,Unassigned,25,In 'New Candidate' for 25 days (limit is 7),Move to the next step or close the candidate out.
+11,High,Omar Patel,Office Assistant,Dana Wu,24,"Finished assessment 24 days ago, no call yet | In 'Assessment Completed' for 24 days (limit is 7)","Review the score, then call the candidate or reject them. | Move to the next step or close the candidate out."
+12,High,Tara Lee,Office Assistant,Dana Wu,24,In 'Send Assessment' for 24 days (limit is 7),Move to the next step or close the candidate out.
+13,High,Lena Lee,Electrician,Unassigned,23,In 'Interview Scheduled' for 23 days (limit is 7),Move to the next step or close the candidate out.
+14,High,Hana Lopez,HVAC Technician,Mike Torres,18,In 'Send Assessment' for 18 days (limit is 7),Move to the next step or close the candidate out.
+15,High,Ivan Santos,Plumber,Mike Torres,18,In 'Interview Scheduled' for 18 days (limit is 7),Move to the next step or close the candidate out.
+16,High,Ana Smith,Electrician,Unassigned,17,In 'Send Assessment' for 17 days (limit is 7),Move to the next step or close the candidate out.
+17,High,Ivan Santos,Office Assistant,Dana Wu,17,"Finished assessment 17 days ago, no call yet | In 'Assessment Completed' for 17 days (limit is 7)","Review the score, then call the candidate or reject them. | Move to the next step or close the candidate out."
+18,High,Lena Smith,Customer Service Rep,Dana Wu,16,"Finished assessment 16 days ago, no call yet | In 'Assessment Completed' for 16 days (limit is 7)","Review the score, then call the candidate or reject them. | Move to the next step or close the candidate out."
+19,High,Carla Patel,Office Assistant,Dana Wu,15,"Finished assessment 15 days ago, no call yet | In 'Assessment Completed' for 15 days (limit is 7)","Review the score, then call the candidate or reject them. | Move to the next step or close the candidate out."
+20,High,Marco Garcia,Office Assistant,Dana Wu,15,In 'Interview Scheduled' for 15 days (limit is 7),Move to the next step or close the candidate out.
+21,High,Marco Reyes,Customer Service Rep,Dana Wu,15,In 'New Candidate' for 15 days (limit is 7),Move to the next step or close the candidate out.
+22,High,Pia Kim,Plumber,Mike Torres,15,"Finished assessment 15 days ago, no call yet | In 'Assessment Completed' for 15 days (limit is 7)","Review the score, then call the candidate or reject them. | Move to the next step or close the candidate out."
+23,High,Rosa Lopez,Plumber,Mike Torres,15,In 'New Candidate' for 15 days (limit is 7),Move to the next step or close the candidate out.
+24,High,Tara Smith,Office Assistant,Dana Wu,14,In 'Send Assessment' for 14 days (limit is 7),Move to the next step or close the candidate out.
+25,Medium,Pia Lee,Electrician,Unassigned,13,"Finished assessment 13 days ago, no call yet | In 'Assessment Completed' for 13 days (limit is 7)","Review the score, then call the candidate or reject them. | Move to the next step or close the candidate out."
+26,Medium,Pia Lopez,Electrician,Unassigned,13,In 'Interview Scheduled' for 13 days (limit is 7),Move to the next step or close the candidate out.

@@ -1,0 +1,46 @@
+﻿Severity,Category,Line In File,Candidate,Detail
+SKIPPED,Missing fields,3,Lena Lee,blank: Status Date (row skipped)
+SKIPPED,Missing fields,4,Carla Nguyen,blank: Status Date (row skipped)
+SKIPPED,Unreadable status date,5,Hana Lee,'12 Nov 2026' (row skipped). Use a format like 2026-12-13.
+FIX IN SOURCE FILE,Missing fields,7,Rosa Lopez,blank: Assessment Score
+SKIPPED,Unreadable status date,7,Rosa Lopez,'12 Nov 2026' (row skipped). Use a format like 2026-12-13.
+FIX IN SOURCE FILE,Missing fields,8,Rosa Smith,blank: Hiring Manager (listed under 'Unassigned')
+SKIPPED,Unreadable status date,8,Rosa Smith,'29 Nov 2026' (row skipped). Use a format like 2026-12-13.
+FIX IN SOURCE FILE,Missing fields,10,Hana Smith,blank: Hiring Manager (listed under 'Unassigned')
+SKIPPED,Unreadable status date,10,Hana Smith,'21 Nov 2026' (row skipped). Use a format like 2026-12-13.
+SKIPPED,Unreadable status date,11,Jade Lee,'27 Nov 2026' (row skipped). Use a format like 2026-12-13.
+SKIPPED,Unreadable status date,12,Eli Kim,'29 Nov 2026' (row skipped). Use a format like 2026-12-13.
+FIX IN SOURCE FILE,Missing fields,18,Eli Garcia,blank: Hiring Manager (listed under 'Unassigned')
+SKIPPED,Unreadable status date,18,Eli Garcia,'22 Nov 2026' (row skipped). Use a format like 2026-12-13.
+SKIPPED,Missing fields,20,Pia Lee,blank: Status Date (row skipped)
+FIX IN SOURCE FILE,Missing fields,21,Lena Lee,blank: Hiring Manager (listed under 'Unassigned')
+FIX IN SOURCE FILE,Missing fields,22,Ben Kim,blank: Hiring Manager (listed under 'Unassigned')
+SKIPPED,Unreadable status date,24,Tara Reyes,'30 Nov 2026' (row skipped). Use a format like 2026-12-13.
+SKIPPED,Unreadable status date,25,Tara Reyes,'24 Nov 2026' (row skipped). Use a format like 2026-12-13.
+FIX IN SOURCE FILE,Missing fields,28,Pia Lopez,blank: Hiring Manager (listed under 'Unassigned')
+FIX IN SOURCE FILE,Missing fields,32,Hana Nguyen,blank: Hiring Manager (listed under 'Unassigned')
+FIX IN SOURCE FILE,Missing fields,35,Pia Lee,"blank: Hiring Manager, Assessment Score (listed under 'Unassigned')"
+SKIPPED,Unreadable status date,37,Carla Garcia,'18 Nov 2026' (row skipped). Use a format like 2026-12-13.
+SKIPPED,Unreadable status date,38,Fay Lopez,'26 Nov 2026' (row skipped). Use a format like 2026-12-13.
+FIX IN SOURCE FILE,Missing fields,40,Ana Smith,blank: Hiring Manager (listed under 'Unassigned')
+SKIPPED,Unreadable status date,41,Ana Patel,'21 Nov 2026' (row skipped). Use a format like 2026-12-13.
+SKIPPED,Missing fields,45,Eli Kim,"blank: Hiring Manager, Status Date (row skipped)"
+SKIPPED,Missing fields,46,Quinn Santos,blank: Status Date (row skipped)
+SKIPPED,Unreadable status date,47,Hana Lee,'12 Nov 2026' (row skipped). Use a format like 2026-12-13.
+HEADS UP,Dates in more than one format,,,"YYYY-MM-DD (20 rows), MM/DD/YYYY (9 rows). All were read, with slash dates taken as month/day/year."
+HEADS UP,Dates in more than one format,9,Nia Brown,'11/12/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,13,Kai Brown,'11/11/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,22,Ben Kim,'11/18/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,29,Eli Santos,'11/14/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,30,Ivan Santos,'11/25/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,32,Hana Nguyen,'11/15/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,33,Pia Patel,'11/11/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,35,Pia Lee,'11/30/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+HEADS UP,Dates in more than one format,40,Ana Smith,'11/26/2026' is MM/DD/YYYY (most rows use YYYY-MM-DD).
+FIX IN SOURCE FILE,"Duplicate candidate (same person, same job)",6,Rosa Lopez,"Same email and job as line 48; used the newer row (New candidate, 2026-11-28)."
+HEADS UP,Same person applied for more than one job,"21, 26",Lena Lee,Electrician (Interview Scheduled); Plumber (Interview Requested)
+HEADS UP,Same person applied for more than one job,"30, 42",Ivan Santos,Plumber (Interview Scheduled); Office Assistant (Assessment Completed)
+HEADS UP,Unfamiliar status,"48, 22, 23, 32",,"'New candidate' (4 rows). Only the general 'more than N days' rule can apply to it. If it's a finished status, add it to FINAL_STATUSES in the script."
+HEADS UP,Unfamiliar status,"9, 16, 19, 39, 40, 44",,"'Send Assessment' (6 rows). Only the general 'more than N days' rule can apply to it. If it's a finished status, add it to FINAL_STATUSES in the script."
+HEADS UP,Unfamiliar status,"13, 26",,"'Interview Requested' (2 rows). Only the general 'more than N days' rule can apply to it. If it's a finished status, add it to FINAL_STATUSES in the script."
+HEADS UP,Unfamiliar status,"33, 36",,"'Offer Sent' (2 rows). Only the general 'more than N days' rule can apply to it. If it's a finished status, add it to FINAL_STATUSES in the script."
